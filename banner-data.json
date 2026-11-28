@@ -1,10 +1,42 @@
 {
-  "generated_at": 1795889220.3524594,
+  "generated_at": 1795889526.360037,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work67",
+      "account": "@alyssajenningsk99556710",
+      "account_url": "https://www.tiktok.com/@alyssajenningsk99556710",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1795889486.644155,
+      "url": "https://www.tiktok.com/@alyssajenningsk99556710/video/7713286512133164310",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work67",
+      "account": "Ряба Топ",
+      "account_url": "https://www.youtube.com/channel/UCrMEde0z_XXU3LY-VKJPgzQ",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1795889360.988462,
+      "url": "https://www.youtube.com/shorts/1c406NPdlv0",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work66",
