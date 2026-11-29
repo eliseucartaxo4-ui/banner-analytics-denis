@@ -1,7 +1,37 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1795964117.905386,
+  "generated_at": 1795965027.462548,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "ЭТО ПРОБА 3ф",
+      "account": "@angelagarcias74562976",
+      "account_url": "https://www.tiktok.com/@angelagarcias74562976",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1795965023.706126,
+      "url": "https://www.tiktok.com/@angelagarcias74562976/video/7713610915098234134",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "ЭТО ПРОБА 3ф",
+      "account": "Denis_Ryaba Нарезки",
+      "account_url": "https://www.youtube.com/channel/UCsIE8sQEg1MbrL_5gX1yzGg",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1795964897.3981705,
+      "url": "https://www.youtube.com/shorts/P01OqTU1L3Q",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work642",
