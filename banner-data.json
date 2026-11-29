@@ -1,10 +1,26 @@
 {
-  "generated_at": 1795973854.9956763,
+  "generated_at": 1795974162.095887,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work56",
+      "account": "@allisondayk389916",
+      "account_url": "https://www.tiktok.com/@allisondayk389916",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1795973865.4885676,
+      "url": "https://www.tiktok.com/@allisondayk389916/video/7713648899130477846",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work55",
