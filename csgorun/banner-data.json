@@ -1,7 +1,37 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1795951954.9037812,
+  "generated_at": 1795952261.0047274,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work58",
+      "account": "@crystalwalshgr689907",
+      "account_url": "https://www.tiktok.com/@crystalwalshgr689907",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1795952179.5737398,
+      "url": "https://www.tiktok.com/@crystalwalshgr689907/video/7713555772994571542",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work58",
+      "account": "Deniska Стримы",
+      "account_url": "https://www.youtube.com/channel/UCCs8AJdeF-I7J4BFjX3KDgw",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1795952043.5469594,
+      "url": "https://www.youtube.com/shorts/taoIrIhl3rk",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work57",
