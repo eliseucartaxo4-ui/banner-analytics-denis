@@ -1,7 +1,22 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1795968374.3920314,
+  "generated_at": 1795968680.5712159,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work24",
+      "account": "@carldaviss071217",
+      "account_url": "https://www.tiktok.com/@carldaviss071217",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1795968465.4633882,
+      "url": "https://www.tiktok.com/@carldaviss071217/video/7713625727907695894",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work23",
