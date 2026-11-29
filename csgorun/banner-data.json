@@ -1,7 +1,37 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1795946570.16945,
+  "generated_at": 1795946877.494675,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work44",
+      "account": "Ден Ряба | Vibe",
+      "account_url": "https://www.youtube.com/channel/UCJTYinMD1TNKQh2sW0GCLzA",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1795946866.709149,
+      "url": "https://www.youtube.com/shorts/2-_nFdFvQek",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work24",
+      "account": "@carldaviss071217",
+      "account_url": "https://www.tiktok.com/@carldaviss071217",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1795946688.0609245,
+      "url": "https://www.tiktok.com/@carldaviss071217/video/7713532148346621206",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work23",
