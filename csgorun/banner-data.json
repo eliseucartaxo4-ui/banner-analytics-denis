@@ -1,7 +1,22 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1795969289.736561,
+  "generated_at": 1795969596.020285,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work46",
+      "account": "@austinromeroir0175249",
+      "account_url": "https://www.tiktok.com/@austinromeroir0175249",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1795969391.7082,
+      "url": "https://www.tiktok.com/@austinromeroir0175249/video/7713629704669891862",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work45",
