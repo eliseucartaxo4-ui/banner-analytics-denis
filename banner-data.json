@@ -1,10 +1,26 @@
 {
-  "generated_at": 1795974162.095887,
+  "generated_at": 1795974770.1262987,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work57",
+      "account": "@michelleconleybb1395910",
+      "account_url": "https://www.tiktok.com/@michelleconleybb1395910",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1795974501.7363882,
+      "url": "https://www.tiktok.com/@michelleconleybb1395910/video/7713651648819744022",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work56",
