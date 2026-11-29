@@ -1,10 +1,26 @@
 {
-  "generated_at": 1795966549.9715266,
+  "generated_at": 1795967459.8142002,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work17",
+      "account": "@aropokzeropo",
+      "account_url": "https://www.tiktok.com/@aropokzeropo",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1795967403.9502501,
+      "url": "https://www.tiktok.com/@aropokzeropo/video/7713621065733311757",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work15",
