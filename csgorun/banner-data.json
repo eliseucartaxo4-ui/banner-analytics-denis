@@ -1,7 +1,22 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1795961675.3972032,
+  "generated_at": 1795961981.6570761,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work73",
+      "account": "@matthewjonesg836824",
+      "account_url": "https://www.tiktok.com/@matthewjonesg836824",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1795961680.5618057,
+      "url": "https://www.tiktok.com/@matthewjonesg836824/video/7713596575506844931",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work72",
