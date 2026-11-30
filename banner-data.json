@@ -1,10 +1,42 @@
 {
-  "generated_at": 1796072536.5674238,
+  "generated_at": 1796073446.5477319,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work642",
+      "account": "dawidek100",
+      "account_url": "https://www.youtube.com/channel/UCh31hyIH5llp3z2WxYVCZZA",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796073404.941036,
+      "url": "https://www.youtube.com/shorts/mgGJpoXn9eo",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work634",
+      "account": "@patriciagilberti152524",
+      "account_url": "https://www.tiktok.com/@patriciagilberti152524",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796073221.5865452,
+      "url": "https://www.tiktok.com/@patriciagilberti152524/video/7714075646892264726",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work74",
