@@ -1,10 +1,26 @@
 {
-  "generated_at": 1796048088.4008489,
+  "generated_at": 1796048672.902127,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work643",
+      "account": "Вася",
+      "account_url": "https://www.youtube.com/channel/UCUzIBSQb4xDSxqU0ZHUznwg",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796048402.6120307,
+      "url": "https://www.youtube.com/shorts/G9aQU_ZM-P8",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work642",
