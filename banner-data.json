@@ -1,10 +1,26 @@
 {
-  "generated_at": 1796046835.675123,
+  "generated_at": 1796048053.5763264,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work642",
+      "account": "@lucasyamassato607",
+      "account_url": "https://www.tiktok.com/@lucasyamassato607",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796048008.5981634,
+      "url": "https://www.tiktok.com/@lucasyamassato607/video/7713965390644219144",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work634",
@@ -6888,8 +6904,8 @@
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work63",
-      "account": "work63",
-      "account_url": "",
+      "account": "@matthewlyncha9815456",
+      "account_url": "https://www.tiktok.com/@matthewlyncha9815456",
       "platform": "tiktok",
       "views": null,
       "views_source": "нет проверенных данных",
