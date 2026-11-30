@@ -1,7 +1,22 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1796032176.1177292,
+  "generated_at": 1796032482.0887332,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work52",
+      "account": "@justinbaileyuj701873",
+      "account_url": "https://www.tiktok.com/@justinbaileyuj701873",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796032221.8076673,
+      "url": "https://www.tiktok.com/@justinbaileyuj701873/video/7713899572526910722",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work51",
