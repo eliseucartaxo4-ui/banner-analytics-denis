@@ -1,7 +1,22 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1796137780.610155,
+  "generated_at": 1796138950.2317867,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work74",
+      "account": "@charlenecooperud640864",
+      "account_url": "https://www.tiktok.com/@charlenecooperud640864",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796138906.4242008,
+      "url": "https://www.tiktok.com/@charlenecooperud640864/video/7714357780148145430",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work71",
