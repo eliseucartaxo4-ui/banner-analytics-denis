@@ -1,10 +1,42 @@
 {
-  "generated_at": 1796121819.8381913,
+  "generated_at": 1796125267.5611382,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work49",
+      "account": "@laurenricewu281953",
+      "account_url": "https://www.tiktok.com/@laurenricewu281953",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796125189.6063018,
+      "url": "https://www.tiktok.com/@laurenricewu281953/video/7714298852295101718",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work48",
+      "account": "@rachelsmithpb073260",
+      "account_url": "https://www.tiktok.com/@rachelsmithpb073260",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796125020.6937613,
+      "url": "https://www.tiktok.com/@rachelsmithpb073260/video/7714298130417585430",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work47",
