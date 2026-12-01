@@ -1,7 +1,22 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1796160536.101409,
+  "generated_at": 1796160843.2566357,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work64",
+      "account": "@jenniferedwardya65272069",
+      "account_url": "https://www.tiktok.com/@jenniferedwardya65272069",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796160651.8982193,
+      "url": "https://www.tiktok.com/@jenniferedwardya65272069/video/7714451170181369110",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work63",
