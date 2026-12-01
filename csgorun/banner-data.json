@@ -1,7 +1,22 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1796162059.4081604,
+  "generated_at": 1796162667.4675827,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work67",
+      "account": "@alyssajenningsk99556710",
+      "account_url": "https://www.tiktok.com/@alyssajenningsk99556710",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796162528.9139218,
+      "url": "https://www.tiktok.com/@alyssajenningsk99556710/video/7714459225346379030",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work66",
