@@ -1,10 +1,26 @@
 {
-  "generated_at": 1796160843.2566357,
+  "generated_at": 1796161451.4084005,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work65",
+      "account": "@emilyowenn197695",
+      "account_url": "https://www.tiktok.com/@emilyowenn197695",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796161269.2569587,
+      "url": "https://www.tiktok.com/@emilyowenn197695/video/7714453811405933846",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work64",
