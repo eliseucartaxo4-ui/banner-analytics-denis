@@ -1,10 +1,26 @@
 {
-  "generated_at": 1796218135.0307589,
+  "generated_at": 1796218743.8952658,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work66",
+      "account": "@thomasbutlerm39360264",
+      "account_url": "https://www.tiktok.com/@thomasbutlerm39360264",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796218730.3959062,
+      "url": "https://www.tiktok.com/@thomasbutlerm39360264/video/7714700596686703894",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work65",
