@@ -1,7 +1,22 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1796211966.0193043,
+  "generated_at": 1796212275.5910573,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work50",
+      "account": "@jeffreymillertl5058149",
+      "account_url": "https://www.tiktok.com/@jeffreymillertl5058149",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796211996.8817647,
+      "url": "https://www.tiktok.com/@jeffreymillertl5058149/video/7714671631041432854",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work49",
