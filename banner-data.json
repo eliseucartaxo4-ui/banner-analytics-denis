@@ -1,10 +1,42 @@
 {
-  "generated_at": 1796216905.0678215,
+  "generated_at": 1796217212.4657245,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work62",
+      "account": "@cynthiamyersf070289",
+      "account_url": "https://www.tiktok.com/@cynthiamyersf070289",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796217070.5985398,
+      "url": "https://www.tiktok.com/@cynthiamyersf070289/video/7714693466936102166",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work61",
+      "account": "@deniska_vibes_live",
+      "account_url": "https://www.tiktok.com/@deniska_vibes_live",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796216908.047909,
+      "url": "https://www.tiktok.com/@deniska_vibes_live/video/7714692755062082838",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work60",
