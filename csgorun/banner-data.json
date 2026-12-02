@@ -1,7 +1,22 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1796213236.9933157,
+  "generated_at": 1796213850.5131679,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work54",
+      "account": "@jeremymcmillanq918810",
+      "account_url": "https://www.tiktok.com/@jeremymcmillanq918810",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796213787.9678783,
+      "url": "https://www.tiktok.com/@jeremymcmillanq918810/video/7714679370350071062",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work53",
