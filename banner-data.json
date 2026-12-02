@@ -1,10 +1,26 @@
 {
-  "generated_at": 1796221486.8866234,
+  "generated_at": 1796222095.1947267,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work72",
+      "account": "@priscillacalhocb97105718",
+      "account_url": "https://www.tiktok.com/@priscillacalhocb97105718",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796222086.1664107,
+      "url": "https://www.tiktok.com/@priscillacalhocb97105718/video/7714715011628715286",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work71",
