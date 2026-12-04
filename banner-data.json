@@ -1,10 +1,42 @@
 {
-  "generated_at": 1796412678.5149426,
+  "generated_at": 1796412985.415296,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work72",
+      "account": "Ряба Движ",
+      "account_url": "https://www.youtube.com/channel/UCn_ner9WK6FT69BOFm2p2tw",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796412869.5344024,
+      "url": "https://www.youtube.com/shorts/HrXzU3cbOHs",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work71",
+      "account": "@thomasmorenobx13261183",
+      "account_url": "https://www.tiktok.com/@thomasmorenobx13261183",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796412707.706557,
+      "url": "https://www.tiktok.com/@thomasmorenobx13261183/video/7715533736229489942",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work71",
