@@ -1,10 +1,42 @@
 {
-  "generated_at": 1796409000.67544,
+  "generated_at": 1796409611.115542,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work60",
+      "account": "@victoriameyern6918441",
+      "account_url": "https://www.tiktok.com/@victoriameyern6918441",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796409593.2817922,
+      "url": "https://www.tiktok.com/@victoriameyern6918441/video/7715520365669158166",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work60",
+      "account": "Денис Рябцев · Лучшее",
+      "account_url": "https://www.youtube.com/channel/UC8KGNnGhtghI7KMK28IqJuQ",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796409442.832331,
+      "url": "https://www.youtube.com/shorts/frfJ8funwy8",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work59",
