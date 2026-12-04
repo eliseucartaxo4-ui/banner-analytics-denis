@@ -1,10 +1,42 @@
 {
-  "generated_at": 1796395669.8646479,
+  "generated_at": 1796402196.5054812,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work13",
+      "account": "Ден Ряба (work13)",
+      "account_url": "https://www.youtube.com/channel/UC5bvTzvi-z6aBbTYuu7W6Rg",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796402189.7294645,
+      "url": "https://www.youtube.com/shorts/L85ReEz__84",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work1",
+      "account": "@lauralewisr46484288",
+      "account_url": "https://www.tiktok.com/@lauralewisr46484288",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796401974.1215918,
+      "url": "https://www.tiktok.com/@lauralewisr46484288/video/7715487640354655510",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work72",
