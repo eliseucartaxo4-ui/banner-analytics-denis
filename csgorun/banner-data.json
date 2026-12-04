@@ -1,7 +1,37 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1796407774.4836752,
+  "generated_at": 1796408082.8110883,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work58",
+      "account": "Deniska Стримы",
+      "account_url": "https://www.youtube.com/channel/UCCs8AJdeF-I7J4BFjX3KDgw",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796408073.596647,
+      "url": "https://www.youtube.com/shorts/1QIytppP8p4",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work57",
+      "account": "@michelleconleybb1395910",
+      "account_url": "https://www.tiktok.com/@michelleconleybb1395910",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796407794.8573205,
+      "url": "https://www.tiktok.com/@michelleconleybb1395910/video/7715512624456174870",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work57",
