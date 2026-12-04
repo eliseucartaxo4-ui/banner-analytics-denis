@@ -1,10 +1,26 @@
 {
-  "generated_at": 1796388987.3255792,
+  "generated_at": 1796389292.9238582,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "ЭТО ПРОБА 3ф",
+      "account": "Denis_Ryaba Нарезки",
+      "account_url": "https://www.youtube.com/channel/UCsIE8sQEg1MbrL_5gX1yzGg",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796389202.9839537,
+      "url": "https://www.youtube.com/shorts/RVlyTGurxYM",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work643",
