@@ -1,10 +1,42 @@
 {
-  "generated_at": 1796410523.0908172,
+  "generated_at": 1796410829.8393273,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work64",
+      "account": "@jenniferedwardya65272069",
+      "account_url": "https://www.tiktok.com/@jenniferedwardya65272069",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796410736.8133411,
+      "url": "https://www.tiktok.com/@jenniferedwardya65272069/video/7715525280256806166",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work63",
+      "account": "@matthewlyncha9815456",
+      "account_url": "https://www.tiktok.com/@matthewlyncha9815456",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796410578.0221848,
+      "url": "https://www.tiktok.com/@matthewlyncha9815456/video/7715524604697054486",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work62",
