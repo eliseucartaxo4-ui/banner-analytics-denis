@@ -1,10 +1,26 @@
 {
-  "generated_at": 1796466695.1736882,
+  "generated_at": 1796467002.6390026,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work15",
+      "account": "Ден Ряба | Клипы",
+      "account_url": "https://www.youtube.com/channel/UCihLZLylVm5Y3p-CJn8wPsw",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796466974.1049433,
+      "url": "https://www.youtube.com/shorts/PAyILYZl42M",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work14",
