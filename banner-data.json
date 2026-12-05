@@ -1,10 +1,42 @@
 {
-  "generated_at": 1796474478.8611612,
+  "generated_at": 1796474785.3063111,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work65",
+      "account": "@emilyowenn197695",
+      "account_url": "https://www.tiktok.com/@emilyowenn197695",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796474729.5157719,
+      "url": "https://www.tiktok.com/@emilyowenn197695/video/7715800121245666583",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work65",
+      "account": "Denis Ryabcev Шоу",
+      "account_url": "https://www.youtube.com/channel/UCw72xO70DDbopQid0N9zDuQ",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796474604.2626045,
+      "url": "https://www.youtube.com/shorts/TQUj_KlWp4g",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work64",
