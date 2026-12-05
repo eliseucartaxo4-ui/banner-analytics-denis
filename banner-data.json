@@ -1,10 +1,42 @@
 {
-  "generated_at": 1796469568.134153,
+  "generated_at": 1796469879.086383,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work45",
+      "account": "@pemokidag774",
+      "account_url": "https://www.tiktok.com/@pemokidag774",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796469780.9753416,
+      "url": "https://www.tiktok.com/@pemokidag774/video/7715778827598744854",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work44",
+      "account": "@user8278593368309",
+      "account_url": "https://www.tiktok.com/@user8278593368309",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796469628.1851017,
+      "url": "https://www.tiktok.com/@user8278593368309/video/7715778060003429654",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work44",
