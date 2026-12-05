@@ -1,10 +1,42 @@
 {
-  "generated_at": 1796469879.086383,
+  "generated_at": 1796470185.7521145,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work47",
+      "account": "Денис Рябцев | Нарезки",
+      "account_url": "https://www.youtube.com/channel/UCXsqJbHUg0cfoRZsSPbMNOQ",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796470108.189859,
+      "url": "https://www.youtube.com/shorts/gQN20e2jEb8",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work46",
+      "account": "@austinromeroir0175249",
+      "account_url": "https://www.tiktok.com/@austinromeroir0175249",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796469924.150007,
+      "url": "https://www.tiktok.com/@austinromeroir0175249/video/7715779452067695894",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work45",
