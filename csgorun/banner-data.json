@@ -1,7 +1,22 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1796485131.061407,
+  "generated_at": 1796485437.9354987,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work13",
+      "account": "Ден Ряба (work13)",
+      "account_url": "https://www.youtube.com/channel/UC5bvTzvi-z6aBbTYuu7W6Rg",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796485179.4529984,
+      "url": "https://www.youtube.com/shorts/EAoYFZuy66M",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work1",
