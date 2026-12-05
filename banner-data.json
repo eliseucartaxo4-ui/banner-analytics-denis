@@ -1,10 +1,42 @@
 {
-  "generated_at": 1796471104.9528267,
+  "generated_at": 1796471411.8465035,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work52",
+      "account": "@justinbaileyuj701873",
+      "account_url": "https://www.tiktok.com/@justinbaileyuj701873",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796471281.5133677,
+      "url": "https://www.tiktok.com/@justinbaileyuj701873/video/7715785301549157654",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work51",
+      "account": "@michaelfrankliwo33777259",
+      "account_url": "https://www.tiktok.com/@michaelfrankliwo33777259",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796471119.7095652,
+      "url": "https://www.tiktok.com/@michaelfrankliwo33777259/video/7715784600848567574",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work50",
