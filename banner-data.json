@@ -1,10 +1,42 @@
 {
-  "generated_at": 1796476011.441286,
+  "generated_at": 1796476318.0460577,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work70",
+      "account": "@ashleywilliamsp61599188",
+      "account_url": "https://www.tiktok.com/@ashleywilliamsp61599188",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796476265.442722,
+      "url": "https://www.tiktok.com/@ashleywilliamsp61599188/video/7715806713445633302",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work70",
+      "account": "Denis ryabcev Clips",
+      "account_url": "https://www.youtube.com/channel/UC5bvTzvi-z6aBbTYuu7W6Rg",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796476130.1787596,
+      "url": "https://www.youtube.com/shorts/65AFf7i6I04",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work69",
