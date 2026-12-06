@@ -1,7 +1,37 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1796594013.659132,
+  "generated_at": 1796594317.63009,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work54",
+      "account": "Ряба Нарезчик",
+      "account_url": "https://www.youtube.com/channel/UCUS0r7OM-eODoMe5WqN7txw",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796594267.2664862,
+      "url": "https://www.youtube.com/shorts/DHd95uVO7SU",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work53",
+      "account": "@ashleybutleral76989147",
+      "account_url": "https://www.tiktok.com/@ashleybutleral76989147",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796594065.800516,
+      "url": "https://www.tiktok.com/@ashleybutleral76989147/video/7716312646475140374",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work53",
