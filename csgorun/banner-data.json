@@ -1,7 +1,22 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1796669176.4723291,
+  "generated_at": 1796675416.8653028,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work1",
+      "account": "@lauralewisr46484288",
+      "account_url": "https://www.tiktok.com/@lauralewisr46484288",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796675391.1271715,
+      "url": "https://www.tiktok.com/@lauralewisr46484288/video/7716661931670588694",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "ЭТО ПРОБА 3ф",
