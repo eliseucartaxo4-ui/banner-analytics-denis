@@ -1,10 +1,42 @@
 {
-  "generated_at": 1796679423.5888257,
+  "generated_at": 1796679729.92857,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work54",
+      "account": "@jeremymcmillanq918810",
+      "account_url": "https://www.tiktok.com/@jeremymcmillanq918810",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796679581.0800397,
+      "url": "https://www.tiktok.com/@jeremymcmillanq918810/video/7716679946533375254",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work54",
+      "account": "Ряба Нарезчик",
+      "account_url": "https://www.youtube.com/channel/UCUS0r7OM-eODoMe5WqN7txw",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796679450.8601847,
+      "url": "https://www.youtube.com/shorts/CERZl-5NEIk",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work53",
