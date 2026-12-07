@@ -1,7 +1,22 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1796657625.927435,
+  "generated_at": 1796658232.993849,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work642",
+      "account": "@lucasyamassato607",
+      "account_url": "https://www.tiktok.com/@lucasyamassato607",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796658222.1505,
+      "url": "https://www.tiktok.com/@lucasyamassato607/video/7716588215267953941",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work634",
