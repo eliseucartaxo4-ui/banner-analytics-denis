@@ -1,7 +1,22 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1796663116.9037654,
+  "generated_at": 1796663726.0595424,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work69",
+      "account": "@joshuaharveys8308280",
+      "account_url": "https://www.tiktok.com/@joshuaharveys8308280",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796663669.7614489,
+      "url": "https://www.tiktok.com/@joshuaharveys8308280/video/7716611615935794454",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work67",
