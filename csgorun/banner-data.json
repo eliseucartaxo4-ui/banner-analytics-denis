@@ -1,7 +1,37 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1796675416.8653028,
+  "generated_at": 1796675723.9867566,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work14",
+      "account": "Ден Ряба | Лучшее",
+      "account_url": "https://www.youtube.com/channel/UCly8awoC69ZLSRZ3CnYNm_Q",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796675704.5139866,
+      "url": "https://www.youtube.com/shorts/z1d1O1IUDIs",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work13",
+      "account": "Ден Ряба (work13)",
+      "account_url": "https://www.youtube.com/channel/UC5bvTzvi-z6aBbTYuu7W6Rg",
+      "platform": "youtube",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796675544.7072039,
+      "url": "https://www.youtube.com/shorts/uoQ95m3DM1Y",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work1",
