@@ -1,10 +1,26 @@
 {
-  "generated_at": 1796664362.1212068,
+  "generated_at": 1796664975.2953115,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work71",
+      "account": "@thomasmorenobx13261183",
+      "account_url": "https://www.tiktok.com/@thomasmorenobx13261183",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796664818.7848017,
+      "url": "https://www.tiktok.com/@thomasmorenobx13261183/video/7716616516489301270",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work70",
