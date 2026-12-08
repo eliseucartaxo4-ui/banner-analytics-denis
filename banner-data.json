@@ -1,10 +1,26 @@
 {
-  "generated_at": 1796750459.0770354,
+  "generated_at": 1796751070.4986567,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work23",
+      "account": "@unairodero5",
+      "account_url": "https://www.tiktok.com/@unairodero5",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796750890.1707606,
+      "url": "https://www.tiktok.com/@unairodero5/video/7716986141777431821",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work17",
