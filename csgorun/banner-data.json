@@ -1,7 +1,37 @@
 {
   "banner": "CSGORUN",
-  "generated_at": 1796818072.5888565,
+  "generated_at": 1796818681.3289266,
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work69",
+      "account": "@joshuaharveys8308280",
+      "account_url": "https://www.tiktok.com/@joshuaharveys8308280",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796818625.126723,
+      "url": "https://www.tiktok.com/@joshuaharveys8308280/video/7717277123127381270",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work68",
+      "account": "@melissahunton354530",
+      "account_url": "https://www.tiktok.com/@melissahunton354530",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796818482.6370041,
+      "url": "https://www.tiktok.com/@melissahunton354530/video/7717276501527366934",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work67",
