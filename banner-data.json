@@ -1,10 +1,26 @@
 {
-  "generated_at": 1796804969.5098977,
+  "generated_at": 1796806483.928384,
   "banners": [
     "CSGORUN",
     "RubUP"
   ],
   "publications": [
+    {
+      "person": "ДЕНИС РЯБЦЕВ",
+      "profile": "work15",
+      "account": "@dotadva218",
+      "account_url": "https://www.tiktok.com/@dotadva218",
+      "platform": "tiktok",
+      "views": null,
+      "views_source": "нет проверенных данных",
+      "views_checked_at": null,
+      "published_at": 1796806386.917472,
+      "url": "https://www.tiktok.com/@dotadva218/video/7717224503952133406",
+      "has_video_id": true,
+      "evidence": "папка исходника: CSGORUN",
+      "source_tracked": true,
+      "banner": "CSGORUN"
+    },
     {
       "person": "ДЕНИС РЯБЦЕВ",
       "profile": "work1",
